@@ -1,0 +1,23 @@
+# Safety net: never commit infrastructure configs, credentials, or keys
+config-firewall-*.xml
+*-NONAT-fix.xml
+*.key
+*.pem
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+*.ovpn
+wg*.conf
+*wireguard*.conf
+.env
+.env.*
+secrets*
+*.secret
+
+# Local working instructions - not for the public repo
+CLAUDE.md
+
+# OS / editor cruft
+.DS_Store
+*.swp
